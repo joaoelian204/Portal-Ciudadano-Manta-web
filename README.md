@@ -8,6 +8,14 @@
 [![Supabase](https://img.shields.io/badge/Supabase-Backend-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com/)
 [![Vite](https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Recorrido por el Portal Ciudadano Manta" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://portal-ciudadano-manta-web.vercel.app/"><b>🌐 Ver la demo en vivo</b></a>
+</p>
+
 ---
 
 ## 📋 Descripción
